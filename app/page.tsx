@@ -192,7 +192,28 @@ export default function Home() {
           </div>
         </div>
       </section>
-      
+
+      <section className="py-20 bg-gradient-to-b from-[#000033]/80 to-[#000033]">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto flex flex-col items-center">
+            <img src="/CBquiz_logo.png" alt="毎日宇宙クイズ 過去問" className="w-48 md:w-64 h-auto object-contain mb-2"/>
+            <h2 className="text-3xl md:text-5xl font-serif text-[#EEEEFF] mb-6 text-center text-balance">
+              毎日宇宙クイズ、700問以上。
+            </h2>
+            <p className="text-[#EEEEFF]/90 font-sans leading-relaxed mb-8 text-center">
+              SNSで出題してきた過去問が、いつでも解ける
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center w-full">
+              <a href="https://cbquiz.archive.fsif.jp/" target="_blank" rel="noopener noreferrer">
+                <Button className="bg-[#83CBEB] text-[#000033] hover:bg-[#83CBEB]/90 text-lg px-8 py-6 font-sans font-medium w-full sm:w-auto">
+                  過去問サイトへ
+                </Button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-20 bg-gradient-to-b from-[#000033] to-[#000033]/80">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
