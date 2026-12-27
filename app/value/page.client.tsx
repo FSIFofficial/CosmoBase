@@ -119,6 +119,15 @@ export default function ValuePageContent() {
                     運営がおすすめする宇宙に関するイベントを紹介。レベル別に分かれた情報で、次につながるきっかけやパートナーとの連携を創出します。
                   </p>
                 </div>
+                <div className="bg-[#000033]/60 border border-[#A6D7DB]/20 rounded-xl p-6 hover:border-[#A6D7DB]/50 transition-all hover:-translate-y-1">
+                  <div className="flex items-center mb-4 h-12">
+                    <img src="/spacecraft_horizontal_navy.png" alt="宇宙機シミュレーター" className="h-full w-auto object-contain" />
+                  </div>
+                  <h3 className="text-xl font-serif text-[#EEEEFF] mb-3">宇宙機シミュレーター</h3>
+                  <p className="text-[#EEEEFF]/70 font-sans text-sm leading-relaxed">
+                    人工衛星プロジェクトの責任者になって、ミッション成功を目指すシミュレーションゲーム
+                  </p>
+                </div>
               </div>
             </div>
 
