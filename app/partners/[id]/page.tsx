@@ -84,7 +84,7 @@ export default async function PartnerDetailPage({ params }: Props) {
               
               {/* ▼ ロゴ画像 ▼ */}
               <div className="flex-shrink-0 w-full sm:w-auto">
-                <div className="flex h-40 w-full sm:w-56 p-4 items-center justify-center rounded-lg bg-[#EEEEFF]/5 border border-[#83CBEB]/30">
+                <div className="flex h-40 w-full sm:w-56 p-4 items-center justify-center rounded-lg bg-white border border-[#83CBEB]/30">
                   {partner.logo ? (
                     <Image
                       src={partner.logo}
