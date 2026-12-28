@@ -114,7 +114,7 @@ export default function PartnerList({ initialPartners }: { initialPartners: Part
                 </div>
 
                 {/* ロゴ画像 */}
-                <div className="mb-4 flex h-24 w-full items-center justify-center rounded-lg bg-[#EEEEFF]/5 p-3 border border-[#83CBEB]/10">
+                <div className="mb-4 flex h-24 w-full items-center justify-center rounded-lg bg-white p-3 border border-[#83CBEB]/10">
                   {partner.logo ? (
                     <Image
                       src={partner.logo}
