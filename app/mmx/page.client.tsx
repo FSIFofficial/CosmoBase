@@ -4,6 +4,7 @@ import type React from "react"
 import { useEffect, useRef, useState } from "react"
 import { ArrowDown, ArrowUpRight, Check, Send } from "lucide-react"
 import { supabase } from "@/lib/supabase"
+import { trackEvent } from "@/lib/track"
 import styles from "./mmx.module.css"
 
 // MMXの打ち上げは2026年10月20日(日本時間)を予定
@@ -227,6 +228,7 @@ export default function MMXPageContent() {
       resetForm()
       setShowForm(false)
       setSent(true)
+      trackEvent("mmx_comment_submit")
     } catch (error) {
       console.error(error)
       setSubmitError("送信に失敗しました。時間をおいて再度お試しください。")
