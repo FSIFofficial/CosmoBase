@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 import Header from "@/components/header"
 import Footer from "@/components/footer"
 import { Button } from "@/components/ui/button"
+import { trackEvent } from "@/lib/track"
 
 export default function PartnerPageContent() {
   useEffect(() => {
@@ -66,6 +67,7 @@ export default function PartnerPageContent() {
         body: formData,
       })
       setIsSuccess(true)
+      trackEvent("partner_apply")
     } catch (error) {
       console.error(error)
       alert("送信に失敗しました。時間をおいて再度お試しください。")

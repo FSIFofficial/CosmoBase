@@ -3,6 +3,7 @@ import { Telescope, Satellite, Rocket, Building, ArrowLeft, ArrowRight, Share2, 
 import React, { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import { AutoLink } from "@/components/auto-link"
+import { trackEvent } from "@/lib/track"
 import { FullDiagnosisCard } from "@/components/full-diagnosis-card"
 
 // ==========================================
@@ -301,6 +302,7 @@ export function SpaceType() {
 
   useEffect(() => {
     if (isLoading) {
+      trackEvent("space_type_complete");
       // 1. スプレッドシートへデータ送信（非同期）
       const sendDataToSheet = async () => {
         try {

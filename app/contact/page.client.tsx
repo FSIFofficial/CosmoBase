@@ -5,6 +5,7 @@ import Header from "@/components/header"
 import Footer from "@/components/footer"
 import { Mail, MessageSquare } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { trackEvent } from "@/lib/track"
 
 export default function ContactPageContent() {
   useEffect(() => {
@@ -44,6 +45,7 @@ export default function ContactPageContent() {
         body: formData,
       })
       setIsSuccess(true)
+      trackEvent("contact_submit")
     } catch (error) {
       console.error(error)
       alert("送信に失敗しました。時間をおいて再度お試しください。")

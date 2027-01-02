@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, FormEvent } from 'react';
+import { trackEvent } from "@/lib/track"
 
 export default function FSIFApplicationForm() {
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -35,6 +36,7 @@ export default function FSIFApplicationForm() {
       
       // no-corsの場合、成功ステータスは不透明（opaque）になりますが、エラーがthrowされなければ送信完了とみなします
       setIsSubmitted(true);
+      trackEvent("member_contact_submit");
     } catch (error) {
       console.error('送信エラー:', error);
       alert('送信に失敗しました。通信環境をご確認ください。');
